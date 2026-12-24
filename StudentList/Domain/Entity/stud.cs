@@ -7,7 +7,7 @@
         //public string Department { get; set; }
         //public int Marks { get; set; }
         //public int CGPA { get; set; }
-        public string FatherName { get; set; }
+        //public string FatherName { get; set; }
 
     }
 }
